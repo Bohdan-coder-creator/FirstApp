@@ -23,7 +23,7 @@ namespace Prb.Inleiding.FirstApp.Wpf
 
         private void btnOk_Click(object sender, RoutedEventArgs e)
         {
-            MessageBox.Show("Hello " + txtName.Text + ", welcome to C#!", "Hello!");
+            MessageBox.Show("Hello " + txtName.Text + ",  welcome to C#!", "Hello!");
         }
     }
 }
